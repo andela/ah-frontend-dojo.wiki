@@ -1,4 +1,4 @@
-When creating a file, use the follow these naming conventions while naming your file.
+When creating a file, use these naming conventions.
 
 ### Components
 #### These should be named in PascalCase, i.e
