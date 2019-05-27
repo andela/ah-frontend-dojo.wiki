@@ -15,12 +15,12 @@ This web application serves as a project for simulations
 
   2. **Ordering**
 
-     Are my imports appropriately ordered as outlined in the [wiki](https://github.com/andela/activo-web/wiki/Import-Ordering)?
+     Are my imports appropriately ordered as outlined in the [wiki](https://github.com/andela/ah-frontend-dojo/wiki/Import-Ordering)?
 
-     Are my CSS properties appropriately ordered as outlined in the [wiki](https://github.com/andela/activo-web/wiki/CSS-Ordering)?
+     Are my CSS properties appropriately ordered as outlined in the [wiki](https://github.com/andela/ah-frontend-dojo/wiki/CSS-Ordering)?
 
 
-* Did I follow the best practices as stated in the wiki when writing my [components](https://github.com/andela/activo-web/wiki/Best-Practices-For-Writing-A-Component) and [functions](https://github.com/andela/activo-web/wiki/Best-practices-for-writing-a-function)?
+* Did I follow the best practices as stated in the wiki when writing my [components](https://github.com/andela/ah-frontend-dojo/wiki/Best-Practices-For-Writing-A-Component) and [functions](https://github.com/andela/ah-frontend-dojo/wiki/Best-practices-for-writing-a-function)?
 * Did I repeat any code that could have been abstracted and concise?
 * Is there a section of code that I could have made re-usable?
 * Is my code properly documented?
